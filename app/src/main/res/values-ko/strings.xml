@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">패밀리 링크 부모 액세스 코드</string>
+    <string name="settings_content_desc">세션 설정</string>
+    <string name="language_content_desc">언어</string>
+    <string name="back_content_desc">뒤로</string>
+    <string name="copy_content_desc">코드 복사</string>
+    <string name="copied_snackbar">액세스 코드 %1$s 복사됨</string>
+    <string name="dismiss">닫기</string>
+    <string name="sign_in">로그인</string>
+    <string name="manage">관리</string>
+    <string name="session_active">Google 세션 활성</string>
+    <string name="session_inactive">로그인 안 함</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">쿠키로 구성됨</string>
+    <string name="google_web_session">Google 웹 세션</string>
+    <string name="manual_cookie_session">수동 쿠키 세션</string>
+    <string name="session_inactive_subtitle">패밀리 링크에 로그인하거나 SAPISID 쿠키 붙여넣기</string>
+    <string name="connect_title">Google 패밀리 링크 세션 연결</string>
+    <string name="connect_desc">FLOTP는 SAPISIDHASH 인증을 사용하여 Google KidsManagementService RPC에서 실시간 부모 액세스 코드를 생성합니다.</string>
+    <string name="sign_in_with_google">Google로 로그인</string>
+    <string name="paste_cookies_manually">쿠키 수동 붙여넣기</string>
+    <string name="current_code_header">현재 부모 액세스 코드</string>
+    <string name="tap_to_copy">탭하여 복사</string>
+    <string name="code_expired">코드 만료됨</string>
+    <string name="expires_in">만료까지</string>
+    <string name="no_active_code">아직 활성 코드가 없습니다. 생성을 눌러 API에서 실시간 코드를 가져오세요.</string>
+    <string name="generate_code">코드 생성</string>
+    <string name="refresh_code">코드 새로고침</string>
+    <string name="copy">복사</string>
+    <string name="auto_refresh_title">만료 시 자동 새로고침</string>
+    <string name="auto_refresh_desc">타이머가 00:00에 도달하면 자동으로 새 코드 가져오기</string>
+    <string name="endpoint_info_title">API 엔드포인트</string>
+    <string name="endpoint_info_desc">동적 SAPISIDHASH (SHA-1) 인증을 사용하며 6자리 코드와 서버 유효 기간을 반환합니다.</string>
+    <string name="sign_in_screen_title">패밀리 링크에 로그인</string>
+    <string name="done">완료</string>
+    <string name="sign_in_incomplete_snackbar">세션을 캡처하기 전에 패밀리 링크 로그인을 완료하세요.</string>
+    <string name="settings_screen_title">세션 및 API 설정</string>
+    <string name="settings_instructions">Google 쿠키 헤더를 붙여넣으세요 (SAPISID 또는 __Secure-3PAPISID와 SID/HSID/SSID 세션 쿠키 포함) 또는 내장 브라우저로 로그인하세요.</string>
+    <string name="google_cookies_label">Google 쿠키</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">구성된 쿠키 없음</string>
+    <string name="cookies_detected">SAPISID 토큰 감지됨</string>
+    <string name="cookies_missing_sapisid">SAPISID / __Secure-3PAPISID 쿠키 누락</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">저장</string>
+    <string name="clear">지우기</string>
+    <string name="saved_missing_sapisid">저장되었지만 SAPISID 또는 __Secure-3PAPISID 쿠키를 찾을 수 없습니다.</string>
+    <string name="session_cleared">세션 지워짐</string>
+    <string name="error_missing_auth">먼저 Google로 로그인하거나 세션 쿠키를 구성하세요.</string>
+    <string name="error_generate_failed">부모 액세스 코드 생성에 실패했습니다.</string>
+    <string name="language_section_title">언어</string>
+    <string name="language_match_system">시스템과 일치</string>
+    <string name="language_dialog_title">언어 선택</string>
+    <string name="call_app_section_title">전화 및 통화 앱 역할</string>
+    <string name="call_app_status_default">FLOTP가 기본 전화 앱으로 설정됨</string>
+    <string name="call_app_status_available">FLOTP가 다이얼러 및 통화 앱으로 등록됨</string>
+    <string name="set_default_phone_app">기본 전화 앱으로 설정</string>
+    <string name="dialer_banner_title">발신 번호: %1$s</string>
+    <string name="dialer_banner_subtitle">전화/다イヤラー 인텐트로 열림</string>
+    <string name="in_call_title">활성 통화</string>
+    <string name="in_call_incoming">수신 통화</string>
+    <string name="in_call_dialing">발신 중...</string>
+    <string name="in_call_connected">연결됨</string>
+    <string name="in_call_ended">통화 종료</string>
+    <string name="in_call_unknown">알 수 없는 발신자</string>
+    <string name="in_call_answer">받기</string>
+    <string name="in_call_decline">거절</string>
+    <string name="in_call_hangup">끊기</string>
+    <string name="in_call_mute">음소거</string>
+    <string name="in_call_speaker">스피커</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">고급 옵션</string>
+    <string name="dynamic_color_title">머티리얼 유 (다이내믹 컬러)</string>
+    <string name="dynamic_color_desc">배경화면에서 시스템 다이내믹 컬러 사용</string>
+    <string name="progress_max_duration_title">진행 표시줄 최대 지속시간</string>
+    <string name="progress_max_duration_value">60:00 (고정)</string>
+    <string name="progress_max_duration_desc">코드 유효성 진행률은 항상 최대 60분 기준으로 조정됨</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">QR 코드 스캔</string>
+    <string name="scan_qr_code_button">QR 코드 스캔</string>
+    <string name="qr_code_session">QR 코드 세션</string>
+    <string name="qr_code_success">QR 코드가 성공적으로 스캔되었습니다!</string>
+    <string name="qr_code_invalid">유효하지 않은 QR 코드입니다. 유효한 쿠키 QR 코드를 스캔하세요.</string>
+    <string name="qr_scanner_not_available" translatable="false">QR 코드 스캐너를 사용할 수 없습니다. 바코드 스캐너 앱을 설치하세요.</string>
+    <string name="qr_scanner_instruction" translatable="false">프레임 안에 QR 코드를 맞춰 스캔하세요</string>
+    <string name="switch_camera" translatable="false">카메라 전환</string>
+    <string name="cancel" translatable="false">취소</string>
+    <string name="flash_on" translatable="false">플래시 켜기</string>
+    <string name="flash_off" translatable="false">플래시 끄기</string>
+    <string name="grant_camera_permission" translatable="false">QR 코드 스캔을 위해 카메라 권한 허용</string>
+    <string name="camera_permission_required" translatable="false">QR 코드 스캔을 위해 카메라 권한이 필요함</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">카메라를 QR 코드에 맞춰 스캔</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">QR 코드는 화면 어디서나 감지됨 - 프레임 불필요</string>
+</resources>

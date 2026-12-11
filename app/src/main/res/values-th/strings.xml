@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">รหัสเข้าถึงผู้ปกครอง Family Link</string>
+    <string name="settings_content_desc">การตั้งค่าซีกชัน</string>
+    <string name="language_content_desc">ภาษา</string>
+    <string name="back_content_desc">ย้อนกลับ</string>
+    <string name="copy_content_desc">คัดลอกรหัส</string>
+    <string name="copied_snackbar">คัดลอกรหัสเข้าถึง %1$s แล้ว</string>
+    <string name="dismiss">ปิด</string>
+    <string name="sign_in">ลงชื่อเข้าใช้</string>
+    <string name="manage">จัดการ</string>
+    <string name="session_active">เซสชัน Google ใช้งาน中</string>
+    <string name="session_inactive">ยังไม่ได้ลงชื่อเข้าใช้</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">กำหนดค่าผ่านคุกกี้</string>
+    <string name="google_web_session">เซสชันเว็บ Google</string>
+    <string name="manual_cookie_session">เซสชันคุกกี้ด้วยตนเอง</string>
+    <string name="session_inactive_subtitle">ลงชื่อเข้าใช้ Family Link หรือวางคุกกี้ SAPISID</string>
+    <string name="connect_title">เชื่อมต่อเซสชัน Google Family Link ของคุณ</string>
+    <string name="connect_desc">FLOTP สร้างรหัสเข้าถึงผู้ปกครองแบบเรียลไทม์จาก Google KidsManagementService RPC โดยใช้การตรวจสอบสิทธิ์ SAPISIDHASH</string>
+    <string name="sign_in_with_google">ลงชื่อเข้าใช้กับ Google</string>
+    <string name="paste_cookies_manually">วางคุกกี้ด้วยตนเอง</string>
+    <string name="current_code_header">รหัสเข้าถึงผู้ปกครองปัจจุบัน</string>
+    <string name="tap_to_copy">แตะเพื่อคัดลอก</string>
+    <string name="code_expired">รหัสหมดอายุ</string>
+    <string name="expires_in">หมดอายุใน</string>
+    <string name="no_active_code">ยังไม่มีรหัสที่ใช้งานอยู่ แตะ สร้าง เพื่อดึงรหัสจาก API</string>
+    <string name="generate_code">สร้างรหัส</string>
+    <string name="refresh_code">รีเฟรชรหัส</string>
+    <string name="copy">คัดลอก</string>
+    <string name="auto_refresh_title">ออโต้รีเฟรชเมื่อหมดอายุ</string>
+    <string name="auto_refresh_desc">ดึงรหัสใหม่อัตโนมัติเมื่อตัวนับเวลาถึง 00:00</string>
+    <string name="endpoint_info_title">엔드포인트 API</string>
+    <string name="endpoint_info_desc">ใช้การอนุมัติ SAPISIDHASH (SHA-1) แบบไดนามิก และคืนค่ารหัส 6 หลักพร้อมระยะเวลาที่ถูกต้องจากเซิร์ฟเวอร์</string>
+    <string name="sign_in_screen_title">ลงชื่อเข้าใช้ Family Link</string>
+    <string name="done">เสร็จสิ้น</string>
+    <string name="sign_in_incomplete_snackbar">กรุณาเเสดงการลงชื่อเข้าใช้ Family Link ให้เสร็จสิ้นก่อนจับเซสชัน</string>
+    <string name="settings_screen_title">การตั้งค่าซีกชัน &amp; API</string>
+    <string name="settings_instructions">วางเฮดเดอร์ Cookie ของ Google (ต้องมี SAPISID หรือ __Secure-3PAPISID รวมถึงคุกกี้เซสชัน SID/HSID/SSID) หรือลงชื่อเข้าใช้ผ่านเบราว์เซอร์ในตัว</string>
+    <string name="google_cookies_label">คุกกี้ Google</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">ไม่ได้กำหนดคุกกี้</string>
+    <string name="cookies_detected">ตรวจพบโทเค็น SAPISID</string>
+    <string name="cookies_missing_sapisid">ไม่มีคุกกี้ SAPISID / __Secure-3PAPISID</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">บันทึก</string>
+    <string name="clear">ล้าง</string>
+    <string name="saved_missing_sapisid">บันทึกแล้ว แต่ไม่พบคุกกี้ SAPISID หรือ __Secure-3PAPISID</string>
+    <string name="session_cleared">ล้างเซสชันแล้ว</string>
+    <string name="error_missing_auth">กรุณาลงชื่อเข้าใช้กับ Google หรือกำหนดคุกกี้เซสชันก่อน</string>
+    <string name="error_generate_failed">ไม่สามารถสร้างรหัสเข้าถึงผู้ปกครองได้</string>
+    <string name="language_section_title">ภาษา</string>
+    <string name="language_match_system">ตรงกับระบบ</string>
+    <string name="language_dialog_title">เลือกภาษา</string>
+    <string name="call_app_section_title">บทบาทแอพโทรศัพท์ &amp; การโทร</string>
+    <string name="call_app_status_default">FLOTP ถูกตั้งเป็นแอพโทรศัพท์เริ่มต้น</string>
+    <string name="call_app_status_available">FLOTP ลงทะเบียนเป็นแอพดัชและโทร</string>
+    <string name="set_default_phone_app">ตั้งเป็นแอพโทรศัพท์เริ่มต้น</string>
+    <string name="dialer_banner_title">หมายเลขที่โทร: %1$s</string>
+    <string name="dialer_banner_subtitle">เปิดผ่าน intent โทรศัพท์ / แพดเดอร์</string>
+    <string name="in_call_title">การโทรที่ใช้งานอยู่</string>
+    <string name="in_call_incoming">การโทรเข้า</string>
+    <string name="in_call_dialing">กำลังโทร...</string>
+    <string name="in_call_connected">เชื่อมต่อแล้ว</string>
+    <string name="in_call_ended">การโทรสิ้นสุด</string>
+    <string name="in_call_unknown">ผู้โทรไม่ทราบ</string>
+    <string name="in_call_answer">ตอบ</string>
+    <string name="in_call_decline">ปฏิเสธ</string>
+    <string name="in_call_hangup">วางสาย</string>
+    <string name="in_call_mute">ปิดเสียง</string>
+    <string name="in_call_speaker">ลำโพง</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">ตัวเลือกขั้นสูง</string>
+    <string name="dynamic_color_title">Material You (สีไดนามิก)</string>
+    <string name="dynamic_color_desc">ใช้สีไดนามิกของระบบจาก배경화면</string>
+    <string name="progress_max_duration_title">ระยะเวลาสูงสุดแถบความคืบหน้า</string>
+    <string name="progress_max_duration_value">60:00 (คงที่)</string>
+    <string name="progress_max_duration_desc">ความคืบหน้าความถูกต้องของรหัสปรับขนาดเป็นสูงสุด 60 นาทีเสมอ</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">สแกน QR Code</string>
+    <string name="scan_qr_code_button">สแกน QR Code</string>
+    <string name="qr_code_session">เซสชัน QR Code</string>
+    <string name="qr_code_success">สแกน QR Code สำเร็จ!</string>
+    <string name="qr_code_invalid">QR Code ไม่ถูกต้อง กรุณาสแกน QR Code คุกกี้ที่ถูกต้อง</string>
+    <string name="qr_scanner_not_available" translatable="false">สแกนเนอร์ QR Code ไม่พร้อมใช้งาน โปรดติดตั้งแอพสแกนบาร์โค้ด</string>
+    <string name="qr_scanner_instruction" translatable="false">จัดตำแหน่ง QR Code ให้อยู่ในกรอบเพื่อสแกน</string>
+    <string name="switch_camera" translatable="false">สลับกล้อง</string>
+    <string name="cancel" translatable="false">ยกเลิก</string>
+    <string name="flash_on" translatable="false">แฟลชเปิด</string>
+    <string name="flash_off" translatable="false">แฟลชปิด</string>
+    <string name="grant_camera_permission" translatable="false">อนุญาตสิทธิ์กล้องเพื่อสแกน QR Code</string>
+    <string name="camera_permission_required" translatable="false">ต้องการสิทธิ์กล้องเพื่อสแกน QR Code</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">จุดกล้องไปที่ QR Code เพื่อสแกน</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">ตรวจจับ QR Code ได้ทุกที่บนหน้าจอ - ไม่ต้องมีกรอบ</string>
+</resources>

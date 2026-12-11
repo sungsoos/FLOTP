@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">Código de acceso parental de Family Link</string>
+    <string name="settings_content_desc">Ajustes de sesión</string>
+    <string name="language_content_desc">Idioma</string>
+    <string name="back_content_desc">Atrás</string>
+    <string name="copy_content_desc">Copiar código</string>
+    <string name="copied_snackbar">Código de acceso %1$s copiado</string>
+    <string name="dismiss">Descartar</string>
+    <string name="sign_in">Iniciar sesión</string>
+    <string name="manage">Gestionar</string>
+    <string name="session_active">Sesión de Google activa</string>
+    <string name="session_inactive">Sesión no iniciada</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">Configurado mediante cookies</string>
+    <string name="google_web_session">Sesión web de Google</string>
+    <string name="manual_cookie_session">Sesión manual por cookies</string>
+    <string name="session_inactive_subtitle">Inicia sesión en Family Link o pega las cookies SAPISID</string>
+    <string name="connect_title">Conecta tu sesión de Google Family Link</string>
+    <string name="connect_desc">FLOTP genera códigos de acceso parental en vivo directamente desde KidsManagementService RPC usando autenticación SAPISIDHASH.</string>
+    <string name="sign_in_with_google">Iniciar sesión con Google</string>
+    <string name="paste_cookies_manually">Pegar cookies manualmente</string>
+    <string name="current_code_header">CÓDIGO DE ACCESO PARENTAL ACTUAL</string>
+    <string name="tap_to_copy">Toca para copiar</string>
+    <string name="code_expired">Código caducado</string>
+    <string name="expires_in">Caduca en</string>
+    <string name="no_active_code">Aún no hay código activo. Toca Generar para obtener uno en vivo desde la API.</string>
+    <string name="generate_code">Generar código</string>
+    <string name="refresh_code">Actualizar código</string>
+    <string name="copy">Copiar</string>
+    <string name="auto_refresh_title">Actualizar al caducar</string>
+    <string name="auto_refresh_desc">Obtiene automáticamente un nuevo código cuando el temporizador llega a 00:00</string>
+    <string name="endpoint_info_title">Endpoint de API</string>
+    <string name="endpoint_info_desc">Usa autorización SAPISIDHASH (SHA-1) dinámica y devuelve el código de 6 dígitos y la duración del servidor.</string>
+    <string name="sign_in_screen_title">Iniciar sesión en Family Link</string>
+    <string name="done">Listo</string>
+    <string name="sign_in_incomplete_snackbar">Completa el inicio de sesión en Family Link antes de capturar la sesión.</string>
+    <string name="settings_screen_title">Ajustes de sesión y API</string>
+    <string name="settings_instructions">Pega el encabezado Cookie de Google (debe incluir SAPISID o __Secure-3PAPISID junto con SID/HSID/SSID) o inicia sesión con el navegador integrado.</string>
+    <string name="google_cookies_label">Cookies de Google</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">Sin cookies configuradas</string>
+    <string name="cookies_detected">Token SAPISID detectado</string>
+    <string name="cookies_missing_sapisid">Falta la cookie SAPISID / __Secure-3PAPISID</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">Guardar</string>
+    <string name="clear">Borrar</string>
+    <string name="saved_missing_sapisid">Guardado, pero no se encontró ninguna cookie SAPISID ni __Secure-3PAPISID.</string>
+    <string name="session_cleared">Sesión borrada</string>
+    <string name="error_missing_auth">Primero inicia sesión con Google o configura las cookies.</string>
+    <string name="error_generate_failed">Error al generar el código de acceso parental.</string>
+    <string name="language_section_title">Idioma</string>
+    <string name="language_match_system">Igual que el sistema</string>
+    <string name="language_dialog_title">Seleccionar idioma</string>
+    <string name="call_app_section_title">Rol de app de teléfono y llamadas</string>
+    <string name="call_app_status_default">FLOTP está configurada como app de teléfono predeterminada</string>
+    <string name="call_app_status_available">FLOTP está registrada como app de marcador y llamadas</string>
+    <string name="set_default_phone_app">Establecer como teléfono predeterminado</string>
+    <string name="dialer_banner_title">Número marcado: %1$s</string>
+    <string name="dialer_banner_subtitle">Abierto desde el intent de teléfono / marcador</string>
+    <string name="in_call_title">Llamada activa</string>
+    <string name="in_call_incoming">Llamada entrante</string>
+    <string name="in_call_dialing">Llamando...</string>
+    <string name="in_call_connected">Conectada</string>
+    <string name="in_call_ended">Llamada finalizada</string>
+    <string name="in_call_unknown">Número desconocido</string>
+    <string name="in_call_answer">Responder</string>
+    <string name="in_call_decline">Rechazar</string>
+    <string name="in_call_hangup">Colgar</string>
+    <string name="in_call_mute">Silenciar</string>
+    <string name="in_call_speaker">Altavoz</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">Opciones avanzadas</string>
+    <string name="dynamic_color_title">Material You (Color dinámico)</string>
+    <string name="dynamic_color_desc">Usar colores dinámicos del sistema desde el fondo de pantalla</string>
+    <string name="progress_max_duration_title">Duración máxima de la barra de progreso</string>
+    <string name="progress_max_duration_value">60:00 (Fijo)</string>
+    <string name="progress_max_duration_desc">El progreso de validez del código siempre se escala a 60 minutos máximo</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">Escanear código QR</string>
+    <string name="scan_qr_code_button">Escanear código QR</string>
+    <string name="qr_code_session">Sesión de código QR</string>
+    <string name="qr_code_success">¡Código QR escaneado correctamente!</string>
+    <string name="qr_code_invalid">Código QR no válido. Escanee un código QR de cookies válido.</string>
+    <string name="qr_scanner_not_available" translatable="false">Escáner de código QR no disponible. Instale una app de escaneo de códigos de barras.</string>
+    <string name="qr_scanner_instruction" translatable="false">Alinee el código QR dentro del marco para escanear</string>
+    <string name="switch_camera" translatable="false">Cambiar cámara</string>
+    <string name="cancel" translatable="false">Cancelar</string>
+    <string name="flash_on" translatable="false">Flash encendido</string>
+    <string name="flash_off" translatable="false">Flash apagado</string>
+    <string name="grant_camera_permission" translatable="false">Conceda permiso de cámara para escanear códigos QR</string>
+    <string name="camera_permission_required" translatable="false">Se requiere permiso de cámara para escanear códigos QR</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">Apunte la cámara al código QR para escanear</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">Los códigos QR se detectan en cualquier parte de la pantalla - no se necesita marco</string>
+</resources>

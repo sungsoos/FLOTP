@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">رمز وصول الوالدين لـ Family Link</string>
+    <string name="settings_content_desc">إعدادات الجلسة</string>
+    <string name="language_content_desc">اللغة</string>
+    <string name="back_content_desc">رجوع</string>
+    <string name="copy_content_desc">نسخ الرمز</string>
+    <string name="copied_snackbar">تم نسخ رمز الوصول %1$s</string>
+    <string name="dismiss">إغلاق</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="manage">إدارة</string>
+    <string name="session_active">جلسة Google نشطة</string>
+    <string name="session_inactive">لم يتم تسجيل الدخول</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">تم التكوين عبر ملفات تعريف الارتباط</string>
+    <string name="google_web_session">جلسة ويب Google</string>
+    <string name="manual_cookie_session">جلسة ملفات تعريف ارتباط يدوية</string>
+    <string name="session_inactive_subtitle">سجّل الدخول إلى Family Link أو الصق ملفات تعريف ارتباط SAPISID</string>
+    <string name="connect_title">توصيل جلسة Google Family Link</string>
+    <string name="connect_desc">ينشئ FLOTP رموز وصول الوالدين مباشرةً من Google KidsManagementService RPC باستخدام مصادقة SAPISIDHASH.</string>
+    <string name="sign_in_with_google">تسجيل الدخول باستخدام Google</string>
+    <string name="paste_cookies_manually">لصق ملفات تعريف الارتباط يدويًا</string>
+    <string name="current_code_header">رمز وصول الوالدين الحالي</string>
+    <string name="tap_to_copy">انقر للنسخ</string>
+    <string name="code_expired">انتهت صلاحية الرمز</string>
+    <string name="expires_in">تنتهي الصلاحية خلال</string>
+    <string name="no_active_code">لا يوجد رمز نشط بعد. انقر على إنشاء لجلب رمز مباشر من API.</string>
+    <string name="generate_code">إنشاء رمز</string>
+    <string name="refresh_code">تحديث الرمز</string>
+    <string name="copy">نسخ</string>
+    <string name="auto_refresh_title">تحديث تلقائي عند انتهاء الصلاحية</string>
+    <string name="auto_refresh_desc">جلب رمز جديد تلقائيًا عند وصول المؤقت إلى 00:00</string>
+    <string name="endpoint_info_title">نقطة نهاية API</string>
+    <string name="endpoint_info_desc">يستخدم تفويض SAPISIDHASH (SHA-1) الديناميكي ويعيد الرمز المكون من 6 أرقام ومدة الصلاحية.</string>
+    <string name="sign_in_screen_title">تسجيل الدخول إلى Family Link</string>
+    <string name="done">تم</string>
+    <string name="sign_in_incomplete_snackbar">أكمل تسجيل الدخول إلى Family Link قبل التقاط الجلسة.</string>
+    <string name="settings_screen_title">إعدادات الجلسة و API</string>
+    <string name="settings_instructions">الصق ترويسة Cookie الخاصة بـ Google (يجب أن تتضمن SAPISID أو __Secure-3PAPISID مع SID/HSID/SSID) أو سجّل الدخول عبر المتصفح المدمج.</string>
+    <string name="google_cookies_label">ملفات تعريف ارتباط Google</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">لم يتم تكوين ملفات تعريف الارتباط</string>
+    <string name="cookies_detected">تم اكتشاف رمز SAPISID</string>
+    <string name="cookies_missing_sapisid">ملف تعريف الارتباط SAPISID / __Secure-3PAPISID مفقود</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">حفظ</string>
+    <string name="clear">مسح</string>
+    <string name="saved_missing_sapisid">تم الحفظ، ولكن لم يتم العثور على SAPISID أو __Secure-3PAPISID.</string>
+    <string name="session_cleared">تم مسح الجلسة</string>
+    <string name="error_missing_auth">يرجى تسجيل الدخول باستخدام Google أو تكوين ملفات تعريف الارتباط أولاً.</string>
+    <string name="error_generate_failed">تعذر إنشاء رمز وصول الوالدين.</string>
+    <string name="language_section_title">اللغة</string>
+    <string name="language_match_system">مطابقة النظام</string>
+    <string name="language_dialog_title">اختر اللغة</string>
+    <string name="call_app_section_title">دور تطبيق الهاتف والمكالمات</string>
+    <string name="call_app_status_default">تم تعيين FLOTP كتطبيق الهاتف الافتراضي</string>
+    <string name="call_app_status_available">تم تسجيل FLOTP كتطبيق اتصال وهاتف</string>
+    <string name="set_default_phone_app">تعيين كتطبيق الهاتف الافتراضي</string>
+    <string name="dialer_banner_title">الرقم المطلوب: %1$s</string>
+    <string name="dialer_banner_subtitle">تم الفتح عبر Intent الهاتف / لوحة الاتصال</string>
+    <string name="in_call_title">مكالمة نشطة</string>
+    <string name="in_call_incoming">مكالمة واردة</string>
+    <string name="in_call_dialing">جارٍ الاتصال...</string>
+    <string name="in_call_connected">متصل</string>
+    <string name="in_call_ended">انتهت المكالمة</string>
+    <string name="in_call_unknown">متصل غير معروف</string>
+    <string name="in_call_answer">رد</string>
+    <string name="in_call_decline">رفض</string>
+    <string name="in_call_hangup">إنهاء</string>
+    <string name="in_call_mute">كتم الصوت</string>
+    <string name="in_call_speaker">مكبر الصوت</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">خيارات متقدمة</string>
+    <string name="dynamic_color_title">Material You (اللون الديناميكي)</string>
+    <string name="dynamic_color_desc">استخدام الألوان الديناميكية للنظام من خلفية الشاشة</string>
+    <string name="progress_max_duration_title">الحد الأقصى لمدة شريط التقدم</string>
+    <string name="progress_max_duration_value">60:00 (ثابت)</string>
+    <string name="progress_max_duration_desc">يتغير شريط تقدم صلاحية الرمز دائماً ليصل إلى 60 دقيقة كحد أقصى</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">مسح رمز الاستجابة السريعة</string>
+    <string name="scan_qr_code_button">مسح رمز الاستجابة السريعة</string>
+    <string name="qr_code_session">جلسة رمز الاستجابة السريعة</string>
+    <string name="qr_code_success">تم مسح رمز الاستجابة السريعة بنجاح!</string>
+    <string name="qr_code_invalid">رمز الاستجابة السريعة غير صالح. يرجى مسح رمز QR صالح لملفات تعريف الارتباط.</string>
+    <string name="qr_scanner_not_available" translatable="false">ماسح رمز الاستجابة السريعة غير متاح. يرجى تثبيت تطبيق ماسح الباركود.</string>
+    <string name="qr_scanner_instruction" translatable="false">قم بمحاذاة رمز الاستجابة السريعة داخل الإطار للمسح</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">وجّه الكاميرا نحو رمز QR للمسح</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">يتم اكتشاف رموز QR في أي مكان على الشاشة - لا حاجة للإطار</string>
+    <string name="switch_camera" translatable="false">تبديل الكاميرا</string>
+    <string name="cancel" translatable="false">إلغاء</string>
+    <string name="flash_on" translatable="false">تشغيل الفلاش</string>
+    <string name="flash_off" translatable="false">إيقاف الفلاش</string>
+    <string name="grant_camera_permission" translatable="false">امنح إذن الكاميرا لمسح رموز QR</string>
+    <string name="camera_permission_required" translatable="false">مطلوب إذن الكاميرا لمسح رموز QR</string>
+</resources>

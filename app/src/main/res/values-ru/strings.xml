@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">Код родительского доступа Family Link</string>
+    <string name="settings_content_desc">Настройки сессии</string>
+    <string name="language_content_desc">Язык</string>
+    <string name="back_content_desc">Назад</string>
+    <string name="copy_content_desc">Копировать код</string>
+    <string name="copied_snackbar">Код доступа %1$s скопирован</string>
+    <string name="dismiss">Закрыть</string>
+    <string name="sign_in">Войти</string>
+    <string name="manage">Управлять</string>
+    <string name="session_active">Сессия Google активна</string>
+    <string name="session_inactive">Не выполнен вход</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">Настроено через cookies</string>
+    <string name="google_web_session">Веб-сессия Google</string>
+    <string name="manual_cookie_session">Ручная cookie-сессия</string>
+    <string name="session_inactive_subtitle">Войдите в Family Link или вставьте cookies SAPISID</string>
+    <string name="connect_title">Подключите вашу сессию Google Family Link</string>
+    <string name="connect_desc">FLOTP генерирует коды родительского доступа в реальном времени напрямую из Google KidsManagementService RPC с использованием аутентификации SAPISIDHASH.</string>
+    <string name="sign_in_with_google">Войти через Google</string>
+    <string name="paste_cookies_manually">Вставить cookies вручную</string>
+    <string name="current_code_header">ТЕКУЩИЙ КОД РОДИТЕЛЬСКОГО ДОСТУПА</string>
+    <string name="tap_to_copy">Нажмите для копирования</string>
+    <string name="code_expired">Срок действия кода истёк</string>
+    <string name="expires_in">Истекает через</string>
+    <string name="no_active_code">Активного кода пока нет. Нажмите Создать, чтобы получить код от API.</string>
+    <string name="generate_code">Создать код</string>
+    <string name="refresh_code">Обновить код</string>
+    <string name="copy">Копировать</string>
+    <string name="auto_refresh_title">Автообновление при истечении</string>
+    <string name="auto_refresh_desc">Автоматически получает новый код, когда таймер достигает 00:00</string>
+    <string name="endpoint_info_title">Конечная точка API</string>
+    <string name="endpoint_info_desc">Использует динамическую авторизацию SAPISIDHASH (SHA-1) и возвращает 6-значный код и длительность действия на сервере.</string>
+    <string name="sign_in_screen_title">Вход в Family Link</string>
+    <string name="done">Готово</string>
+    <string name="sign_in_incomplete_snackbar">Завершите вход в Family Link перед захватом сессии.</string>
+    <string name="settings_screen_title">Настройки сессии и API</string>
+    <string name="settings_instructions">Вставьте заголовок Cookie Google (должен содержать SAPISID или __Secure-3PAPISID вместе с сессионными cookies SID/HSID/SSID) или войдите через встроенный браузер.</string>
+    <string name="google_cookies_label">Cookies Google</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">Cookies не настроены</string>
+    <string name="cookies_detected">Токен SAPISID обнаружен</string>
+    <string name="cookies_missing_sapisid">Отсутствует cookie SAPISID / __Secure-3PAPISID</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">Сохранить</string>
+    <string name="clear">Очистить</string>
+    <string name="saved_missing_sapisid">Сохранено, но cookie SAPISID или __Secure-3PAPISID не найден.</string>
+    <string name="session_cleared">Сессия очищена</string>
+    <string name="error_missing_auth">Сначала войдите через Google или настройте сессионные cookies.</string>
+    <string name="error_generate_failed">Не удалось сгенерировать код родительского доступа.</string>
+    <string name="language_section_title">Язык</string>
+    <string name="language_match_system">Как в системе</string>
+    <string name="language_dialog_title">Выбрать язык</string>
+    <string name="call_app_section_title">Роль приложения телефона и звонков</string>
+    <string name="call_app_status_default">FLOTP установлено как приложение телефона по умолчанию</string>
+    <string name="call_app_status_available">FLOTP зарегистрировано как приложение для набора и звонков</string>
+    <string name="set_default_phone_app">Установить как телефон по умолчанию</string>
+    <string name="dialer_banner_title">Набранный номер: %1$s</string>
+    <string name="dialer_banner_subtitle">Открыто через intent телефона / наборщика</string>
+    <string name="in_call_title">Активный звонок</string>
+    <string name="in_call_incoming">Входящий звонок</string>
+    <string name="in_call_dialing">Набор номера...</string>
+    <string name="in_call_connected">Подключено</string>
+    <string name="in_call_ended">Звонок завершён</string>
+    <string name="in_call_unknown">Неизвестный абонент</string>
+    <string name="in_call_answer">Ответить</string>
+    <string name="in_call_decline">Отклонить</string>
+    <string name="in_call_hangup">Повесить трубку</string>
+    <string name="in_call_mute">Отключить микрофон</string>
+    <string name="in_call_speaker">Громкая связь</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">Расширенные параметры</string>
+    <string name="dynamic_color_title">Material You (Динамический цвет)</string>
+    <string name="dynamic_color_desc">Использовать системные динамические цвета из обоев</string>
+    <string name="progress_max_duration_title">Макс. длительность индикатора прогресса</string>
+    <string name="progress_max_duration_value">60:00 (Фиксировано)</string>
+    <string name="progress_max_duration_desc">Прогресс срока действия кода всегда масштабируется до максимума 60 минут</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">Сканировать QR-код</string>
+    <string name="scan_qr_code_button">Сканировать QR-код</string>
+    <string name="qr_code_session">Сессия QR-кода</string>
+    <string name="qr_code_success">QR-код успешно отсканирован!</string>
+    <string name="qr_code_invalid">Недействительный QR-код. Отсканируйте действительный QR-код с cookies.</string>
+    <string name="qr_scanner_not_available" translatable="false">Сканер QR-кодов недоступен. Установите приложение для сканирования штрих-кодов.</string>
+    <string name="qr_scanner_instruction" translatable="false">Наведите QR-код на рамку для сканирования</string>
+    <string name="switch_camera" translatable="false">Переключить камеру</string>
+    <string name="cancel" translatable="false">Отмена</string>
+    <string name="flash_on" translatable="false">Включить вспышку</string>
+    <string name="flash_off" translatable="false">Выключить вспышку</string>
+    <string name="grant_camera_permission" translatable="false">Разрешите доступ к камере для сканирования QR-кодов</string>
+    <string name="camera_permission_required" translatable="false">Требуется разрешение камеры для сканирования QR-кодов</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">Наведите камеру на QR-код для сканирования</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">QR-коды распознаются в любой части экрана - рамка не нужна</string>
+</resources>

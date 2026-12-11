@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">Family Link Parent Access Code</string>
+    <string name="settings_content_desc">Session Settings</string>
+    <string name="language_content_desc">Language</string>
+    <string name="back_content_desc">Back</string>
+    <string name="copy_content_desc">Copy code</string>
+    <string name="copied_snackbar">Copied access code %1$s</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="sign_in">Sign In</string>
+    <string name="manage">Manage</string>
+    <string name="session_active">Google Session Active</string>
+    <string name="session_inactive">Not Signed In</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">Configured via cookies</string>
+    <string name="google_web_session">Google Web Session</string>
+    <string name="manual_cookie_session">Manual Cookie Session</string>
+    <string name="session_inactive_subtitle">Sign in to Family Link or paste SAPISID cookies</string>
+    <string name="connect_title">Connect Your Google Family Link Session</string>
+    <string name="connect_desc">FLOTP generates live parent access codes directly from Google KidsManagementService RPC using SAPISIDHASH authentication.</string>
+    <string name="dynamic_color_title">Material You (Dynamic Color)</string>
+    <string name="dynamic_color_desc">Use system dynamic colors from wallpaper</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="paste_cookies_manually">Paste Cookies Manually</string>
+    <string name="current_code_header">CURRENT PARENT ACCESS CODE</string>
+    <string name="tap_to_copy">Tap to copy</string>
+    <string name="code_expired">Code expired</string>
+    <string name="expires_in">Expires in</string>
+    <string name="no_active_code">No active code yet. Tap Generate to fetch a live code from the API.</string>
+    <string name="generate_code">Generate Code</string>
+    <string name="refresh_code">Refresh Code</string>
+    <string name="copy">Copy</string>
+    <string name="auto_refresh_title">Auto-refresh on expiration</string>
+    <string name="auto_refresh_desc">Automatically fetch a new code when the timer hits 00:00</string>
+    <string name="endpoint_info_title">API Endpoint</string>
+    <string name="endpoint_info_desc">Uses dynamic SAPISIDHASH (SHA-1) authorization and returns the 6-digit code plus server validity duration.</string>
+    <string name="sign_in_screen_title">Sign in to Family Link</string>
+    <string name="done">Done</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="scan_qr_code_button">Scan QR Code</string>
+    <string name="qr_code_session">QR Code Session</string>
+    <string name="qr_code_success">QR code scanned successfully!</string>
+    <string name="qr_code_invalid">Invalid QR code. Please scan a valid cookie QR code.</string>
+    <string name="qr_scanner_not_available" translatable="false">QR code scanner not available. Please install a barcode scanner app.</string>
+    <string name="qr_scanner_instruction" translatable="false">Align the QR code within the frame to scan</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">Point camera at QR code to scan</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">QR codes are detected anywhere on screen - no frame needed</string>
+    <string name="switch_camera" translatable="false">Switch Camera</string>
+    <string name="cancel" translatable="false">Cancel</string>
+    <string name="flash_on" translatable="false">Flash On</string>
+    <string name="flash_off" translatable="false">Flash Off</string>
+    <string name="grant_camera_permission" translatable="false">Grant camera permission to scan QR codes</string>
+    <string name="camera_permission_required" translatable="false">Camera permission is required to scan QR codes</string>
+    <string name="sign_in_incomplete_snackbar">Sign in to Family Link completely before capturing session.</string>
+    <string name="settings_screen_title">Session &amp; API Settings</string>
+    <string name="settings_instructions">Paste your Google Cookie header (must include SAPISID or __Secure-3PAPISID along with SID/HSID/SSID session cookies) or sign in via the built-in browser.</string>
+    <string name="google_cookies_label">Google Cookies</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">No cookies configured</string>
+    <string name="cookies_detected">SAPISID token detected</string>
+    <string name="cookies_missing_sapisid">Missing SAPISID / __Secure-3PAPISID cookie</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">Save</string>
+    <string name="clear">Clear</string>
+    <string name="saved_missing_sapisid">Saved, but no SAPISID or __Secure-3PAPISID cookie was found.</string>
+    <string name="session_cleared">Session cleared</string>
+    <string name="error_missing_auth">Please sign in with Google or configure session cookies first.</string>
+    <string name="error_generate_failed">Failed to generate parent access code.</string>
+    <string name="language_section_title">Language</string>
+    <string name="language_match_system">Match System</string>
+    <string name="language_dialog_title">Select Language</string>
+    <string name="call_app_section_title">Phone &amp; Call App Role</string>
+    <string name="call_app_status_default">FLOTP is set as the default phone app</string>
+    <string name="call_app_status_available">FLOTP is registered as a dialer and call app</string>
+    <string name="set_default_phone_app">Set as Default Phone App</string>
+    <string name="dialer_banner_title">Dialed Number: %1$s</string>
+    <string name="dialer_banner_subtitle">Opened via Phone / Dialer intent</string>
+    <string name="in_call_title">Active Call</string>
+    <string name="in_call_incoming">Incoming Call</string>
+    <string name="in_call_dialing">Calling...</string>
+    <string name="in_call_connected">Connected</string>
+    <string name="in_call_ended">Call Ended</string>
+    <string name="in_call_unknown">Unknown Caller</string>
+    <string name="in_call_answer">Answer</string>
+    <string name="in_call_decline">Decline</string>
+    <string name="in_call_hangup">Hang Up</string>
+    <string name="in_call_mute">Mute</string>
+    <string name="in_call_speaker">Speaker</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">Advanced Options</string>
+    <string name="api_base_url_label">API Base URL</string>
+    <string name="api_base_url_placeholder">https://familylink.google.com</string>
+    <string name="api_base_url_desc">Base URL for Family Link API calls</string>
+    <string name="user_agent_label">User Agent</string>
+    <string name="user_agent_placeholder">Default (system)</string>
+    <string name="user_agent_desc">Custom User Agent for API requests</string>
+
+    <!-- Disguise Mode -->
+    <string name="disguise_mode_title">Disguise as Calculator</string>
+    <string name="disguise_mode_desc">App appears as a calculator; enter secret code to access FLOTP</string>
+    <string name="disguise_code_label">Calculator Secret Code</string>
+    <string name="disguise_code_placeholder">Enter 4–8 digit code</string>
+    <string name="disguise_code_desc">Numeric code to unlock the real app from calculator mode</string>
+    <string name="disguise_app_name">Calculator</string>
+    <string name="disguise_app_subtitle">Simple Calculator</string>
+    <string name="calculator_hint">Enter code and press = to unlock</string>
+    <string name="calculator_invalid_code">Invalid code</string>
+
+    <string name="progress_max_duration_title">Progress Bar Max Duration</string>
+    <string name="progress_max_duration_value">60:00 (Fixed)</string>
+    <string name="progress_max_duration_desc">Code validity progress always scales to 60 minutes maximum</string>
+</resources>

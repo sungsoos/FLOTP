@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">Family Link 家长访问代码</string>
+    <string name="settings_content_desc">会话设置</string>
+    <string name="language_content_desc">语言</string>
+    <string name="back_content_desc">返回</string>
+    <string name="copy_content_desc">复制代码</string>
+    <string name="copied_snackbar">已复制访问代码 %1$s</string>
+    <string name="dismiss">关闭</string>
+    <string name="sign_in">登录</string>
+    <string name="manage">管理</string>
+    <string name="session_active">Google 会话活跃</string>
+    <string name="session_inactive">未登录</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">通过 Cookie 配置</string>
+    <string name="google_web_session">Google 网页会话</string>
+    <string name="manual_cookie_session">手动 Cookie 会话</string>
+    <string name="session_inactive_subtitle">登录 Family Link 或粘贴 SAPISID Cookie</string>
+    <string name="connect_title">连接您的 Google Family Link 会话</string>
+    <string name="connect_desc">FLOTP 使用 SAPISIDHASH 身份验证直接从 Google KidsManagementService RPC 生成实时家长访问代码。</string>
+    <string name="sign_in_with_google">使用 Google 登录</string>
+    <string name="paste_cookies_manually">手动粘贴 Cookie</string>
+    <string name="current_code_header">当前家长访问代码</string>
+    <string name="tap_to_copy">点击复制</string>
+    <string name="code_expired">代码已过期</string>
+    <string name="expires_in">过期时间</string>
+    <string name="no_active_code">暂无活跃代码。点击生成从 API 获取实时代码。</string>
+    <string name="generate_code">生成代码</string>
+    <string name="refresh_code">刷新代码</string>
+    <string name="copy">复制</string>
+    <string name="auto_refresh_title">过期时自动刷新</string>
+    <string name="auto_refresh_desc">计时器归零时自动获取新代码</string>
+    <string name="endpoint_info_title">API 端点</string>
+    <string name="endpoint_info_desc">使用动态 SAPISIDHASH (SHA-1) 授权，返回 6 位数字代码和服务器有效期。</string>
+    <string name="sign_in_screen_title">登录 Family Link</string>
+    <string name="done">完成</string>
+    <string name="sign_in_incomplete_snackbar">请先完成 Family Link 登录，然后再获取会话。</string>
+    <string name="settings_screen_title">会话和 API 设置</string>
+    <string name="settings_instructions">粘贴您的 Google Cookie 标头（必须包含 SAPISID 或 __Secure-3PAPISID 以及 SID/HSID/SSID 会话 Cookie）或通过内置浏览器登录。</string>
+    <string name="google_cookies_label">Google Cookie</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">未配置 Cookie</string>
+    <string name="cookies_detected">检测到 SAPISID 令牌</string>
+    <string name="cookies_missing_sapisid">缺少 SAPISID / __Secure-3PAPISID Cookie</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">保存</string>
+    <string name="clear">清除</string>
+    <string name="saved_missing_sapisid">已保存，但未找到 SAPISID 或 __Secure-3PAPISID Cookie。</string>
+    <string name="session_cleared">会话已清除</string>
+    <string name="error_missing_auth">请先使用 Google 登录或配置会话 Cookie。</string>
+    <string name="error_generate_failed">生成家长访问代码失败。</string>
+    <string name="language_section_title">语言</string>
+    <string name="language_match_system">跟随系统</string>
+    <string name="language_dialog_title">选择语言</string>
+    <string name="call_app_section_title">电话和通话应用角色</string>
+    <string name="call_app_status_default">FLOTP 已设为默认电话应用</string>
+    <string name="call_app_status_available">FLOTP 已注册为拨号和通话应用</string>
+    <string name="set_default_phone_app">设为默认电话应用</string>
+    <string name="dialer_banner_title">拨打号码: %1$s</string>
+    <string name="dialer_banner_subtitle">通过电话/拨号器 Intent 打开</string>
+    <string name="in_call_title">通话中</string>
+    <string name="in_call_incoming">来电</string>
+    <string name="in_call_dialing">拨号中...</string>
+    <string name="in_call_connected">已接通</string>
+    <string name="in_call_ended">通话结束</string>
+    <string name="in_call_unknown">未知来电</string>
+    <string name="in_call_answer">接听</string>
+    <string name="in_call_decline">拒绝</string>
+    <string name="in_call_hangup">挂断</string>
+    <string name="in_call_mute">静音</string>
+    <string name="in_call_speaker">扬声器</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">高级选项</string>
+    <string name="dynamic_color_title">Material You (动态配色)</string>
+    <string name="dynamic_color_desc">使用来自壁纸的系统动态颜色</string>
+    <string name="progress_max_duration_title">进度条最大时长</string>
+    <string name="progress_max_duration_value">60:00 (固定)</string>
+    <string name="progress_max_duration_desc">代码有效期进度始终按最长 60 分钟缩放</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">扫描二维码</string>
+    <string name="scan_qr_code_button">扫描二维码</string>
+    <string name="qr_code_session">二维码会话</string>
+    <string name="qr_code_success">二维码扫描成功！</string>
+    <string name="qr_code_invalid">无效的二维码。请扫描有效的 Cookie 二维码。</string>
+    <string name="qr_scanner_not_available" translatable="false">二维码扫描器不可用。请安装条形码扫描应用。</string>
+    <string name="qr_scanner_instruction" translatable="false">将二维码对准框内进行扫描</string>
+    <string name="switch_camera" translatable="false">切换摄像头</string>
+    <string name="cancel" translatable="false">取消</string>
+    <string name="flash_on" translatable="false">开启闪光灯</string>
+    <string name="flash_off" translatable="false">关闭闪光灯</string>
+    <string name="grant_camera_permission" translatable="false">授予相机权限以扫描二维码</string>
+    <string name="camera_permission_required" translatable="false">扫描二维码需要相机权限</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">将摄像头对准二维码进行扫描</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">二维码可在屏幕任意位置识别 - 无需框框</string>
+</resources>

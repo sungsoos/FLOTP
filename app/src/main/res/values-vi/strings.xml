@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">Mã truy cập phụ huynh Family Link</string>
+    <string name="settings_content_desc">Cài đặt phiên</string>
+    <string name="language_content_desc">Ngôn ngữ</string>
+    <string name="back_content_desc">Quay lại</string>
+    <string name="copy_content_desc">Sao chép mã</string>
+    <string name="copied_snackbar">Đã sao chép mã truy cập %1$s</string>
+    <string name="dismiss">Đóng</string>
+    <string name="sign_in">Đăng nhập</string>
+    <string name="manage">Quản lý</string>
+    <string name="session_active">Phiên Google hoạt động</string>
+    <string name="session_inactive">Chưa đăng nhập</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">Đã cấu hình qua cookie</string>
+    <string name="google_web_session">Phiên web Google</string>
+    <string name="manual_cookie_session">Phiên cookie thủ công</string>
+    <string name="session_inactive_subtitle">Đăng nhập Family Link hoặc dán cookie SAPISID</string>
+    <string name="connect_title">Kết nối phiên Google Family Link của bạn</string>
+    <string name="connect_desc">FLOTP tạo mã truy cập phụ huynh trực tiếp từ Google KidsManagementService RPC bằng xác thực SAPISIDHASH.</string>
+    <string name="sign_in_with_google">Đăng nhập với Google</string>
+    <string name="paste_cookies_manually">Dán cookie thủ công</string>
+    <string name="current_code_header">MÃ TRUY CẬP PHỤ HUYNH HIỆN TẠI</string>
+    <string name="tap_to_copy">Chạm để sao chép</string>
+    <string name="code_expired">Mã hết hạn</string>
+    <string name="expires_in">Hết hạn sau</string>
+    <string name="no_active_code">Chưa có mã hoạt động. Chạm Tạo mã để lấy mã trực tiếp từ API.</string>
+    <string name="generate_code">Tạo mã</string>
+    <string name="refresh_code">Làm mới mã</string>
+    <string name="copy">Sao chép</string>
+    <string name="auto_refresh_title">Tự động làm mới khi hết hạn</string>
+    <string name="auto_refresh_desc">Tự động lấy mã mới khi bộ đếm đạt 00:00</string>
+    <string name="endpoint_info_title">Điểm cuối API</string>
+    <string name="endpoint_info_desc">Sử dụng ủy quyền SAPISIDHASH (SHA-1) động và trả về mã 6 chữ số kèm thời gian hiệu lực từ máy chủ.</string>
+    <string name="sign_in_screen_title">Đăng nhập Family Link</string>
+    <string name="done">Xong</string>
+    <string name="sign_in_incomplete_snackbar">Hoàn tất đăng nhập Family Link trước khi lấy phiên.</string>
+    <string name="settings_screen_title">Cài đặt phiên &amp; API</string>
+    <string name="settings_instructions">Dán tiêu đề Cookie Google của bạn (phải bao gồm SAPISID hoặc __Secure-3PAPISID cùng với cookie phiên SID/HSID/SSID) hoặc đăng nhập qua trình duyệt tích hợp.</string>
+    <string name="google_cookies_label">Cookie Google</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">Chưa cấu hình cookie</string>
+    <string name="cookies_detected">Phát hiện token SAPISID</string>
+    <string name="cookies_missing_sapisid">Thiếu cookie SAPISID / __Secure-3PAPISID</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">Lưu</string>
+    <string name="clear">Xóa</string>
+    <string name="saved_missing_sapisid">Đã lưu, nhưng không tìm thấy cookie SAPISID hoặc __Secure-3PAPISID.</string>
+    <string name="session_cleared">Đã xóa phiên</string>
+    <string name="error_missing_auth">Vui lòng đăng nhập với Google hoặc cấu hình cookie phiên trước.</string>
+    <string name="error_generate_failed">Không thể tạo mã truy cập phụ huynh.</string>
+    <string name="language_section_title">Ngôn ngữ</string>
+    <string name="language_match_system">Khớp với hệ thống</string>
+    <string name="language_dialog_title">Chọn ngôn ngữ</string>
+    <string name="call_app_section_title">Vai trò ứng dụng điện thoại &amp; cuộc gọi</string>
+    <string name="call_app_status_default">FLOTP được đặt làm ứng dụng điện thoại mặc định</string>
+    <string name="call_app_status_available">FLOTP đã đăng ký làm ứng dụng dialer và cuộc gọi</string>
+    <string name="set_default_phone_app">Đặt làm điện thoại mặc định</string>
+    <string name="dialer_banner_title">Số đã quay: %1$s</string>
+    <string name="dialer_banner_subtitle">Mở qua intent điện thoại / dialer</string>
+    <string name="in_call_title">Cuộc gọi đang hoạt động</string>
+    <string name="in_call_incoming">Cuộc gọi đến</string>
+    <string name="in_call_dialing">Đang quay...</string>
+    <string name="in_call_connected">Đã kết nối</string>
+    <string name="in_call_ended">Cuộc gọi kết thúc</string>
+    <string name="in_call_unknown">Người gọi không xác định</string>
+    <string name="in_call_answer">Trả lời</string>
+    <string name="in_call_decline">Từ chối</string>
+    <string name="in_call_hangup">Ngắt máy</string>
+    <string name="in_call_mute">Tắt tiếng</string>
+    <string name="in_call_speaker">Loa ngoài</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">Tùy chọn nâng cao</string>
+    <string name="dynamic_color_title">Material You (Màu động)</string>
+    <string name="dynamic_color_desc">Sử dụng màu động của hệ thống từ hình nền</string>
+    <string name="progress_max_duration_title">Thời lượng tối đa thanh tiến trình</string>
+    <string name="progress_max_duration_value">60:00 (Cố định)</string>
+    <string name="progress_max_duration_desc">Tiến trình hiệu lực mã luôn tỷ lệ tối đa 60 phút</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">Quét mã QR</string>
+    <string name="scan_qr_code_button">Quét mã QR</string>
+    <string name="qr_code_session">Phiên mã QR</string>
+    <string name="qr_code_success">Đã quét mã QR thành công!</string>
+    <string name="qr_code_invalid">Mã QR không hợp lệ. Vui lòng quét mã QR cookie hợp lệ.</string>
+    <string name="qr_scanner_not_available" translatable="false">Bộ quét mã QR không có sẵn. Vui lòng cài đặt ứng dụng quét mã vạch.</string>
+    <string name="qr_scanner_instruction" translatable="false">Căn chỉnh mã QR trong khung để quét</string>
+    <string name="switch_camera" translatable="false">Chuyển camera</string>
+    <string name="cancel" translatable="false">Hủy</string>
+    <string name="flash_on" translatable="false">Bật flash</string>
+    <string name="flash_off" translatable="false">Tắt flash</string>
+    <string name="grant_camera_permission" translatable="false">Cấp quyền camera để quét mã QR</string>
+    <string name="camera_permission_required" translatable="false">Yêu cầu quyền camera để quét mã QR</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">Hướng camera về mã QR để quét</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">Mã QR được phát hiện ở bất kỳ đâu trên màn hình - không cần khung</string>
+</resources>

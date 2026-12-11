@@ -1,0 +1,20 @@
+# App module build outputs
+/build
+
+# Generated files
+*.apk
+*.aab
+*.ap_
+
+# ProGuard
+*.pro
+
+# Local configuration
+local.properties
+
+# IDE
+*.iml
+
+# Test outputs
+*.ec
+coverage/

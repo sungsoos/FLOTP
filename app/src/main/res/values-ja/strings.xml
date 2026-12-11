@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">ファミリー リンク 保護者用アクセスコード</string>
+    <string name="settings_content_desc">セッション設定</string>
+    <string name="language_content_desc">言語</string>
+    <string name="back_content_desc">戻る</string>
+    <string name="copy_content_desc">コードをコピー</string>
+    <string name="copied_snackbar">アクセスコード %1$s をコピーしました</string>
+    <string name="dismiss">閉じる</string>
+    <string name="sign_in">ログイン</string>
+    <string name="manage">管理</string>
+    <string name="session_active">Google セッション有効</string>
+    <string name="session_inactive">未ログイン</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">Cookieで設定済み</string>
+    <string name="google_web_session">Google ウェブセッション</string>
+    <string name="manual_cookie_session">手動 Cookie セッション</string>
+    <string name="session_inactive_subtitle">ファミリー リンクにログインするか SAPISID Cookie を貼り付けてください</string>
+    <string name="connect_title">Google ファミリー リンク セッションに接続</string>
+    <string name="connect_desc">FLOTP は SAPISIDHASH 認証を使用して Google KidsManagementService RPC からリアルタイムの保護者用アクセスコードを生成します。</string>
+    <string name="sign_in_with_google">Google でログイン</string>
+    <string name="paste_cookies_manually">Cookie を手動で貼り付け</string>
+    <string name="current_code_header">現在の保護者用アクセスコード</string>
+    <string name="tap_to_copy">タップしてコピー</string>
+    <string name="code_expired">コードの有効期限切れ</string>
+    <string name="expires_in">有効期限</string>
+    <string name="no_active_code">有効なコードがありません。生成をタップして API から取得してください。</string>
+    <string name="generate_code">コードを生成</string>
+    <string name="refresh_code">コードを更新</string>
+    <string name="copy">コピー</string>
+    <string name="auto_refresh_title">期限切れ時に自動更新</string>
+    <string name="auto_refresh_desc">タイマーが 00:00 になると新しいコードを自動取得します</string>
+    <string name="endpoint_info_title">API エンドポイント</string>
+    <string name="endpoint_info_desc">動的な SAPISIDHASH (SHA-1) 認証を使用し、6桁のコードとサーバー有効期間を返します。</string>
+    <string name="sign_in_screen_title">ファミリー リンクにログイン</string>
+    <string name="done">完了</string>
+    <string name="sign_in_incomplete_snackbar">セッションを取得する前にファミリー リンクのログインを完了してください。</string>
+    <string name="settings_screen_title">セッションと API 設定</string>
+    <string name="settings_instructions">Google Cookie ヘッダー（SAPISID または __Secure-3PAPISID と SID/HSID/SSID を含む）を貼り付けるか、内蔵ブラウザでログインしてください。</string>
+    <string name="google_cookies_label">Google Cookie</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">Cookie 未設定</string>
+    <string name="cookies_detected">SAPISID トークンを検出しました</string>
+    <string name="cookies_missing_sapisid">SAPISID / __Secure-3PAPISID Cookie が見つかりません</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">保存</string>
+    <string name="clear">クリア</string>
+    <string name="saved_missing_sapisid">保存されましたが、SAPISID または __Secure-3PAPISID Cookie が見つかりませんでした。</string>
+    <string name="session_cleared">セッションをクリアしました</string>
+    <string name="error_missing_auth">先に Google でログインするかセッション Cookie を設定してください。</string>
+    <string name="error_generate_failed">保護者用アクセスコードの生成に失敗しました。</string>
+    <string name="language_section_title">言語</string>
+    <string name="language_match_system">システム設定に合わせる</string>
+    <string name="language_dialog_title">言語を選択</string>
+    <string name="call_app_section_title">電話・通話アプリの役割</string>
+    <string name="call_app_status_default">FLOTP はデフォルトの電話アプリに設定されています</string>
+    <string name="call_app_status_available">FLOTP はダイヤラー・通話アプリとして登録されています</string>
+    <string name="set_default_phone_app">デフォルトの電話アプリに設定</string>
+    <string name="dialer_banner_title">発信番号: %1$s</string>
+    <string name="dialer_banner_subtitle">電話 / ダイヤラーインテントから起動</string>
+    <string name="in_call_title">通話中</string>
+    <string name="in_call_incoming">着信</string>
+    <string name="in_call_dialing">発信中...</string>
+    <string name="in_call_connected">通話中</string>
+    <string name="in_call_ended">通話終了</string>
+    <string name="in_call_unknown">不明な発信者</string>
+    <string name="in_call_answer">応答</string>
+    <string name="in_call_decline">拒否</string>
+    <string name="in_call_hangup">終了</string>
+    <string name="in_call_mute">ミュート</string>
+    <string name="in_call_speaker">スピーカー</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">詳細オプション</string>
+    <string name="dynamic_color_title">Material You (ダイナミック カラー)</string>
+    <string name="dynamic_color_desc">壁紙からシステムのダイナミック カラーを使用</string>
+    <string name="progress_max_duration_title">プログレスバー最大時間</string>
+    <string name="progress_max_duration_value">60:00 (固定)</string>
+    <string name="progress_max_duration_desc">コード有効期限の進行状況は常に最大 60 分にスケーリング</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">QRコードをスキャン</string>
+    <string name="scan_qr_code_button">QRコードをスキャン</string>
+    <string name="qr_code_session">QRコード セッション</string>
+    <string name="qr_code_success">QRコードを正常にスキャンしました！</string>
+    <string name="qr_code_invalid">無効なQRコードです。有効なCookie QRコードをスキャンしてください。</string>
+    <string name="qr_scanner_not_available" translatable="false">QRコードスキャナが利用できません。バーコードスキャナアプリをインストールしてください。</string>
+    <string name="qr_scanner_instruction" translatable="false">フレーム内にQRコードを合わせてスキャンしてください</string>
+    <string name="switch_camera" translatable="false">カメラを切り替え</string>
+    <string name="cancel" translatable="false">キャンセル</string>
+    <string name="flash_on" translatable="false">フラッシュオン</string>
+    <string name="flash_off" translatable="false">フラッシュオフ</string>
+    <string name="grant_camera_permission" translatable="false">QRコードをスキャンするためにカメラ権限を許可してください</string>
+    <string name="camera_permission_required" translatable="false">QRコードをスキャンするためにカメラ権限が必要です</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">カメラをQRコードに向けてスキャン</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">QRコードは画面のどこでも検出されます - フレーム不要</string>
+</resources>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">Family Link 家長存取代碼</string>
+    <string name="settings_content_desc">工作階段設定</string>
+    <string name="language_content_desc">語言</string>
+    <string name="back_content_desc">返回</string>
+    <string name="copy_content_desc">複製代碼</string>
+    <string name="copied_snackbar">已複製存取代碼 %1$s</string>
+    <string name="dismiss">關閉</string>
+    <string name="sign_in">登入</string>
+    <string name="manage">管理</string>
+    <string name="session_active">Google 工作階段啟用</string>
+    <string name="session_inactive">未登入</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">透過 Cookie 設定</string>
+    <string name="google_web_session">Google 網頁工作階段</string>
+    <string name="manual_cookie_session">手動 Cookie 工作階段</string>
+    <string name="session_inactive_subtitle">登入 Family Link 或貼上 SAPISID Cookie</string>
+    <string name="connect_title">連結您的 Google Family Link 工作階段</string>
+    <string name="connect_desc">FLOTP 使用 SAPISIDHASH 驗證直接從 Google KidsManagementService RPC 產生即時家長存取代碼。</string>
+    <string name="sign_in_with_google">使用 Google 登入</string>
+    <string name="paste_cookies_manually">手動貼上 Cookie</string>
+    <string name="current_code_header">目前家長存取代碼</string>
+    <string name="tap_to_copy">點擊複製</string>
+    <string name="code_expired">代碼已過期</string>
+    <string name="expires_in">過期時間</string>
+    <string name="no_active_code">目前沒有啟用代碼。點擊產生從 API 取得即時代碼。</string>
+    <string name="generate_code">產生代碼</string>
+    <string name="refresh_code">重新整理代碼</string>
+    <string name="copy">複製</string>
+    <string name="auto_refresh_title">到期自動重新整理</string>
+    <string name="auto_refresh_desc">計時器歸零時自動取得新代碼</string>
+    <string name="endpoint_info_title">API 端點</string>
+    <string name="endpoint_info_desc">使用動態 SAPISIDHASH (SHA-1) 授權，回傳 6 位數字代碼和伺服器有效期。</string>
+    <string name="sign_in_screen_title">登入 Family Link</string>
+    <string name="done">完成</string>
+    <string name="sign_in_incomplete_snackbar">請先完成 Family Link 登入，再擷取工作階段。</string>
+    <string name="settings_screen_title">工作階段和 API 設定</string>
+    <string name="settings_instructions">貼上您的 Google Cookie 標頭（必須包含 SAPISID 或 __Secure-3PAPISID 以及 SID/HSID/SSID 工作階段 Cookie）或透過內建瀏覽器登入。</string>
+    <string name="google_cookies_label">Google Cookie</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">未設定 Cookie</string>
+    <string name="cookies_detected">偵測到 SAPISID 權杖</string>
+    <string name="cookies_missing_sapisid">缺少 SAPISID / __Secure-3PAPISID Cookie</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">儲存</string>
+    <string name="clear">清除</string>
+    <string name="saved_missing_sapisid">已儲存，但找不到 SAPISID 或 __Secure-3PAPISID Cookie。</string>
+    <string name="session_cleared">工作階段已清除</string>
+    <string name="error_missing_auth">請先使用 Google 登入或設定工作階段 Cookie。</string>
+    <string name="error_generate_failed">產生家長存取代碼失敗。</string>
+    <string name="language_section_title">語言</string>
+    <string name="language_match_system">跟隨系統</string>
+    <string name="language_dialog_title">選擇語言</string>
+    <string name="call_app_section_title">電話與通話應用程式角色</string>
+    <string name="call_app_status_default">FLOTP 已設為預設電話應用程式</string>
+    <string name="call_app_status_available">FLOTP 已註冊為撥號和通話應用程式</string>
+    <string name="set_default_phone_app">設為預設電話應用程式</string>
+    <string name="dialer_banner_title">撥打號碼: %1$s</string>
+    <string name="dialer_banner_subtitle">透過電話/撥號器 Intent 開啟</string>
+    <string name="in_call_title">通話中</string>
+    <string name="in_call_incoming">來電</string>
+    <string name="in_call_dialing">撥號中...</string>
+    <string name="in_call_connected">已接通</string>
+    <string name="in_call_ended">通話結束</string>
+    <string name="in_call_unknown">未知來電</string>
+    <string name="in_call_answer">接聽</string>
+    <string name="in_call_decline">拒絕</string>
+    <string name="in_call_hangup">掛斷</string>
+    <string name="in_call_mute">靜音</string>
+    <string name="in_call_speaker">揚聲器</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">進階選項</string>
+    <string name="dynamic_color_title">Material You (動態配色)</string>
+    <string name="dynamic_color_desc">使用來自壁紙的系統動態顏色</string>
+    <string name="progress_max_duration_title">進度條最長持續時間</string>
+    <string name="progress_max_duration_value">60:00 (固定)</string>
+    <string name="progress_max_duration_desc">代碼有效期進度始終按最長 60 分鐘縮放</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">掃描 QR Code</string>
+    <string name="scan_qr_code_button">掃描 QR Code</string>
+    <string name="qr_code_session">QR Code 工作階段</string>
+    <string name="qr_code_success">QR Code 掃描成功！</string>
+    <string name="qr_code_invalid">無效的 QR Code。請掃描有效的 Cookie QR Code。</string>
+    <string name="qr_scanner_not_available" translatable="false">QR Code 掃描器不可用。請安裝條碼掃描應用程式。</string>
+    <string name="qr_scanner_instruction" translatable="false">將 QR Code 對準框內進行掃描</string>
+    <string name="switch_camera" translatable="false">切換攝影機</string>
+    <string name="cancel" translatable="false">取消</string>
+    <string name="flash_on" translatable="false">開啟閃光燈</string>
+    <string name="flash_off" translatable="false">關閉閃光燈</string>
+    <string name="grant_camera_permission" translatable="false">授予相機權限以掃描 QR Code</string>
+    <string name="camera_permission_required" translatable="false">掃描 QR Code 需要相機權限</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">將攝影機對準 QR Code 進行掃描</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">QR Code 可在螢幕任意位置辨識 - 無需框框</string>
+</resources>

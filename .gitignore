@@ -1,0 +1,66 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Keystore files
+*.jks
+*.keystore
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+
+# ProGuard
+*.pro
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test outputs
+*.ec
+coverage/
+
+# Android Studio
+.cxx/
+.externalNativeBuild/
+
+# Kotlin
+*.klib
+
+# CI/CD
+*.pem
+.keystore
+signing.properties
+
+# Network Log
+*.har

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLOTP</string>
+    <string name="app_subtitle">Kode Akses Orang Tua Family Link</string>
+    <string name="settings_content_desc">Pengaturan Sesi</string>
+    <string name="language_content_desc">Bahasa</string>
+    <string name="back_content_desc">Kembali</string>
+    <string name="copy_content_desc">Salin kode</string>
+    <string name="copied_snackbar">Kode akses %1$s disalin</string>
+    <string name="dismiss">Tutup</string>
+    <string name="sign_in">Masuk</string>
+    <string name="manage">Kelola</string>
+    <string name="session_active">Sesi Google Aktif</string>
+    <string name="session_inactive">Belum Masuk</string>
+    <string name="session_active_subtitle">%1$s • AuthUser %2$s</string>
+    <string name="configured_via_cookies">Dikonfigurasi via cookie</string>
+    <string name="google_web_session">Sesi Web Google</string>
+    <string name="manual_cookie_session">Sesi Cookie Manual</string>
+    <string name="session_inactive_subtitle">Masuk ke Family Link atau tempel cookie SAPISID</string>
+    <string name="connect_title">Hubungkan Sesi Google Family Link Anda</string>
+    <string name="connect_desc">FLOTP menghasilkan kode akses orang tua langsung dari Google KidsManagementService RPC menggunakan autentikasi SAPISIDHASH.</string>
+    <string name="sign_in_with_google">Masuk dengan Google</string>
+    <string name="paste_cookies_manually">Tempel Cookie Manual</string>
+    <string name="current_code_header">KODE AKSES ORANG TUA SAAT INI</string>
+    <string name="tap_to_copy">Ketuk untuk menyalin</string>
+    <string name="code_expired">Kode kedaluwarsa</string>
+    <string name="expires_in">Kedaluwarsa dalam</string>
+    <string name="no_active_code">Belum ada kode aktif. Ketuk Generate untuk mengambil kode langsung dari API.</string>
+    <string name="generate_code">Buat Kode</string>
+    <string name="refresh_code">Muat Ulang Kode</string>
+    <string name="copy">Salin</string>
+    <string name="auto_refresh_title">Muat ulang otomatis saat kedaluwarsa</string>
+    <string name="auto_refresh_desc">Secara otomatis mengambil kode baru saat timer mencapai 00:00</string>
+    <string name="endpoint_info_title">Endpoint API</string>
+    <string name="endpoint_info_desc">Menggunakan otorisasi SAPISIDHASH (SHA-1) dinamis dan mengembalikan kode 6 digit ditambah durasi validitas server.</string>
+    <string name="sign_in_screen_title">Masuk ke Family Link</string>
+    <string name="done">Selesai</string>
+    <string name="sign_in_incomplete_snackbar">Selesaikan masuk ke Family Link sebelum menangkap sesi.</string>
+    <string name="settings_screen_title">Pengaturan Sesi &amp; API</string>
+    <string name="settings_instructions">Tempel header Cookie Google Anda (harus menyertakan SAPISID atau __Secure-3PAPISID bersama dengan cookie sesi SID/HSID/SSID) atau masuk melalui browser bawaan.</string>
+    <string name="google_cookies_label">Cookie Google</string>
+    <string name="google_cookies_placeholder">SAPISID=...; __Secure-3PAPISID=...; SID=...;</string>
+    <string name="cookies_none">Tidak ada cookie yang dikonfigurasi</string>
+    <string name="cookies_detected">Token SAPISID terdeteksi</string>
+    <string name="cookies_missing_sapisid">Cookie SAPISID / __Secure-3PAPISID hilang</string>
+    <string name="auth_user_label">X-Goog-AuthUser</string>
+    <string name="api_key_label">X-Goog-Api-Key</string>
+    <string name="save">Simpan</string>
+    <string name="clear">Hapus</string>
+    <string name="saved_missing_sapisid">Tersimpan, tetapi tidak ditemukan cookie SAPISID atau __Secure-3PAPISID.</string>
+    <string name="session_cleared">Sesi dihapus</string>
+    <string name="error_missing_auth">Silakan masuk dengan Google atau konfigurasikan cookie sesi terlebih dahulu.</string>
+    <string name="error_generate_failed">Gagal membuat kode akses orang tua.</string>
+    <string name="language_section_title">Bahasa</string>
+    <string name="language_match_system">Cocokkan Sistem</string>
+    <string name="language_dialog_title">Pilih Bahasa</string>
+    <string name="call_app_section_title">Peran Aplikasi Telepon &amp; Panggilan</string>
+    <string name="call_app_status_default">FLOTP ditetapkan sebagai aplikasi telepon default</string>
+    <string name="call_app_status_available">FLOTP terdaftar sebagai aplikasi dialer dan panggilan</string>
+    <string name="set_default_phone_app">Tetapkan sebagai Aplikasi Telepon Default</string>
+    <string name="dialer_banner_title">Nomor Ditelpon: %1$s</string>
+    <string name="dialer_banner_subtitle">Dibuka melalui intent Telepon / Dialer</string>
+    <string name="in_call_title">Panggilan Aktif</string>
+    <string name="in_call_incoming">Panggilan Masuk</string>
+    <string name="in_call_dialing">Menelpon...</string>
+    <string name="in_call_connected">Terhubung</string>
+    <string name="in_call_ended">Panggilan Berakhir</string>
+    <string name="in_call_unknown">Penelepon Tidak Dikenal</string>
+    <string name="in_call_answer">Jawab</string>
+    <string name="in_call_decline">Tolak</string>
+    <string name="in_call_hangup">Putus</string>
+    <string name="in_call_mute">Bisu</string>
+    <string name="in_call_speaker">Speaker</string>
+    <!-- Advanced Options -->
+    <string name="advanced_options_title">Opsi Lanjutan</string>
+    <string name="dynamic_color_title">Material You (Warna Dinamis)</string>
+    <string name="dynamic_color_desc">Gunakan warna dinamis sistem dari wallpaper</string>
+    <string name="progress_max_duration_title">Durasi Maks Progress Bar</string>
+    <string name="progress_max_duration_value">60:00 (Tetap)</string>
+    <string name="progress_max_duration_desc">Kemajuan validitas kode selalu diskalakan ke maksimal 60 menit</string>
+
+    <!-- QR Scanner strings -->
+    <string name="scan_qr_code">Pindai Kode QR</string>
+    <string name="scan_qr_code_button">Pindai Kode QR</string>
+    <string name="qr_code_session">Sesi Kode QR</string>
+    <string name="qr_code_success">Kode QR berhasil dipindai!</string>
+    <string name="qr_code_invalid">Kode QR tidak valid. Silakan pindai kode QR cookie yang valid.</string>
+    <string name="qr_scanner_not_available" translatable="false">Pemindai kode QR tidak tersedia. Silakan instal aplikasi pemindai kode batang.</string>
+    <string name="qr_scanner_instruction" translatable="false">Arahkan kode QR ke dalam bingkai untuk memindai</string>
+    <string name="switch_camera" translatable="false">Ganti Kamera</string>
+    <string name="cancel" translatable="false">Batal</string>
+    <string name="flash_on" translatable="false">Flash Nyala</string>
+    <string name="flash_off" translatable="false">Flash Mati</string>
+    <string name="grant_camera_permission" translatable="false">Berikan izin kamera untuk memindai kode QR</string>
+    <string name="camera_permission_required" translatable="false">Izin kamera diperlukan untuk memindai kode QR</string>
+    <string name="qr_scanner_instruction_fullscreen" translatable="false">Arahkan kamera ke kode QR untuk memindai</string>
+    <string name="qr_scanner_hint_fullscreen" translatable="false">Kode QR terdeteksi di mana saja di layar - tidak perlu bingkai</string>
+</resources>
