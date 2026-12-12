@@ -10,21 +10,9 @@
 - Google Family Link 계정
 - 인터넷 권한
 
-### 빌드 및 실행
-
-```bash
-# 프로젝트 클론
-git clone <repository-url>
-cd FLOTP
-
-# Android Studio에서 열기
-# Build > Make Project (Ctrl+F9)
-
-# 실행
-./gradlew installDebug
-```
-
 ### 설정 방법
+
+[여기서 .apk 다운로드](https://github.com/sungsoos/FLOTP/releases/latest)
 
 #### 방법 1: Google 로그인 (WebView)
 1. **초기 실행** 시 로그인 화면 표시
@@ -66,6 +54,20 @@ cd FLOTP
 1. **"수동으로 쿠키 입력"** 클릭
 2. Google 쿠키 헤더 붙여넣기 (SAPISID 또는 __Secure-3PAPISID 포함)
 3. **"저장"** 클릭
+
+### 빌드 및 실행
+
+```bash
+# 프로젝트 클론
+git clone <repository-url>
+cd FLOTP
+
+# Android Studio에서 열기
+# Build > Make Project (Ctrl+F9)
+
+# 실행
+./gradlew installDebug
+```
 
 ### 프로젝트 구조
 
@@ -125,21 +127,9 @@ Apache License 2.0 - 자세한 내용은 [LICENSE](LICENSE) 파일 참조
 - Google Family Link account
 - Internet permission
 
-### Build & Run
-
-```bash
-# Clone project
-git clone <repository-url>
-cd FLOTP
-
-# Open in Android Studio
-# Build > Make Project (Ctrl+F9)
-
-# Run
-./gradlew installDebug
-```
-
 ### Setup
+
+[Download .apk from here](https://github.com/sungsoos/FLOTP/releases/latest)
 
 #### Method 1: Google Sign-in (WebView)
 1. **Initial launch** shows sign-in screen
@@ -181,6 +171,20 @@ cd FLOTP
 1. Tap **"Paste Cookies Manually"**
 2. Paste Google cookie header (must include SAPISID or __Secure-3PAPISID)
 3. Tap **"Save"**
+
+### Build & Run
+
+```bash
+# Clone project
+git clone <repository-url>
+cd FLOTP
+
+# Open in Android Studio
+# Build > Make Project (Ctrl+F9)
+
+# Run
+./gradlew installDebug
+```
 
 ### Project Structure
 
