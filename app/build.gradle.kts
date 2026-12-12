@@ -5,10 +5,10 @@ plugins {
 }
 
 android {
-  namespace = "com.flotp.app"
+  namespace = "kr.sungsoos.flotp"
   compileSdk = 36
   defaultConfig {
-    applicationId = "com.flotp.app"
+    applicationId = "kr.sungsoos.flotp"
     minSdk = 26
     targetSdk = 36
     versionCode = 1
